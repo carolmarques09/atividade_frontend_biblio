@@ -1,0 +1,21 @@
+.header {
+display: flex;
+justify-content: space-between;
+align-items: baseline;
+}
+
+
+.titulo {
+font-size: 1.05rem;
+font-weight: 600;
+}
+
+.categoria {
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+.classificacao {
+    font-size: 0.9rem;
+    color: #FF0000;
+}
